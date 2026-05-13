@@ -1,0 +1,14 @@
+# SVR TRANSPORT - Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://svrtransport.com/sitemap.xml
+
+# Google Bot
+User-agent: Googlebot
+Allow: /
+
+# Bing Bot
+User-agent: Bingbot
+Allow: /
